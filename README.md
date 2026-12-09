@@ -1,7 +1,5 @@
 <div align="center">
 
-  <img src="assets/brand-of-sacrifice.png" alt="Berserk RPG Logo" width="120" />
-
   <h1>BERSERK RPG — Crónicas del Eclipse</h1>
 
   <p>
