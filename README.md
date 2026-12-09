@@ -1,6 +1,5 @@
 <div align="center">
 
-  <!-- Puedes sustituir la ruta por vuestro escudo/marca del sacrificio en el repo -->
   <img src="assets/brand-of-sacrifice.png" alt="Berserk RPG Logo" width="120" />
 
   <h1>BERSERK RPG — Crónicas del Eclipse</h1>
@@ -58,6 +57,8 @@ El código fuente está organizado en **7 paquetes funcionales**, evitando clase
 
 ```text
 Berserk_RPG/
+├── 📁 assets/
+│   └── brand-of-sacrifice.png        # Emblema minimalista de la Marca del Sacrificio
 ├── 📁 src/
 │   ├── 📁 controller/
 │   │   └── Main.java                 # Punto de entrada limpio de la aplicación
@@ -82,3 +83,15 @@ Berserk_RPG/
 │   │   └── ResultadoCombate.java     # Enum de resolución (VICTORIA, DERROTA, HUIDA)
 │   ├── 📁 skills/
 │   │   ├── Habilidades.java          # Clase base de movimientos
+│   │   ├── Ataque.java               # Ataques básicos con escalado de daño
+│   │   └── HabilidadEspecial.java    # Técnicas avanzadas con coste de energía
+│   ├── 📁 map/
+│   │   ├── Zona.java                 # Abstracción de escenarios explorables
+│   │   ├── Senda1.java               # El Asedio de Midland
+│   │   ├── Senda2.java               # El Bosque de los Árboles Espíritu
+│   │   ├── Senda3.java               # El Altar de la Invocación
+│   │   └── ZonaFinal.java            # El Dominio de la Calavera
+│   └── 📁 store/
+│       ├── Tienda.java               # Mercado de pociones y mejoras permanentes
+│       └── GestorRecompensa.java     # Cálculo de oro y experiencia tras cada victoria
+└── README.md                         # Documentación oficial del proyecto
